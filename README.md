@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Utkarsha Chavan!
 
-### 💻 AI/ML Developer | Software Developer
+### 💻  | Software Developer | Artificial Intelligence 
 
 Welcome to my GitHub profile!
 
