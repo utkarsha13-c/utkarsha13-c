@@ -6,7 +6,7 @@
 </h1>
 
 <h3>
-  <span style="color:#E50914;">💻 AI/ML Developer | Software Developer</span>
+  <span style="color:#E50914;">💻 Full Stack Developer | Artificial Intelligence </span>
 </h3>
 
 <p>
