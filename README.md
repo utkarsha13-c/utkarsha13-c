@@ -1,8 +1,22 @@
 
-# 👋 Hi, I'm Utkarsha Chavan!
+<div align="center">
 
-### 💻 AI/ML Developer | Software Developer
+<h1>
+  <span style="color:#FF0000;">👋 Hi, I'm Utkarsha Chavan!</span>
+</h1>
 
-Welcome to my GitHub profile!
+<h3>
+  <span style="color:#E50914;">💻 AI/ML Developer | Software Developer</span>
+</h3>
 
-🌐 [Visit My Portfolio](https://netflix-portfolio-virid.vercel.app/)
+<p>
+  <span style="color:#B3B3B3;">
+    Welcome to my GitHub profile!
+  </span>
+</p>
+
+<a href="https://netflix-portfolio-virid.vercel.app/">
+  <img src="https://img.shields.io/badge/Visit_My_Portfolio-FF0000?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+</div>
